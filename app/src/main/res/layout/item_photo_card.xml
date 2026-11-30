@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Carte photo utilisée dans Home "Recommended" (3 fois, avec <include>).
+    La photo garde un ratio 3:4 ; le texte est sur un dégradé foncé en bas.
+-->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardBackgroundColor="@color/card"
+    app:cardCornerRadius="@dimen/corner"
+    app:strokeWidth="0dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/imgPhoto"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:contentDescription="@null"
+            android:scaleType="centerCrop"
+            app:layout_constraintDimensionRatio="3:4"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:src="@drawable/photo_ex_10" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="@drawable/bg_fade"
+            app:layout_constraintBottom_toBottomOf="@id/imgPhoto"
+            app:layout_constraintEnd_toEndOf="@id/imgPhoto"
+            app:layout_constraintStart_toStartOf="@id/imgPhoto"
+            app:layout_constraintTop_toTopOf="@id/imgPhoto" />
+
+        <TextView
+            android:id="@+id/tvName"
+            style="@style/SubtitleText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="12dp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toTopOf="@id/tvMeta"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            tools:text="Overhead Press" />
+
+        <TextView
+            android:id="@+id/tvMeta"
+            style="@style/SmallText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:textColor="@color/text_grey"
+            app:layout_constraintBottom_toBottomOf="@id/imgPhoto"
+            app:layout_constraintStart_toStartOf="@id/tvName"
+            tools:text="4 × 10 · 12 min" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,13 @@
+.gradle/
+build/
+/local.properties
+.idea/
+*.iml
+.DS_Store
+/captures
+.kotlin/
+
+# personal study notes
+GUIDE_EVALUATION.md
+XML_ET_KOTLIN.md
+DETAILS_XML_KOTLIN.md

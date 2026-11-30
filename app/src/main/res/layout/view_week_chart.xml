@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    GRAPHIQUE DE LA SEMAINE (inclus dans Home et Progress)
+    Fait uniquement avec des LinearLayouts et layout_weight :
+    chaque colonne a weightSum="100" ; le poids de la barre est sa hauteur en pourcentage,
+    la View vide au-dessus prend le reste. Donc le graphique s'adapte à tous les écrans.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <!-- Les 7 barres -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/chart_height"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:weightSum="100">
+
+            <View
+                android:layout_width="12dp"
+                android:layout_height="0dp"
+                android:layout_weight="20" />
+
+            <View
+                android:layout_width="12dp"
+                android:layout_height="0dp"
+                android:layout_weight="80"
+                android:background="@drawable/bg_bar" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:weightSum="100">
+
+            <View
+                android:layout_width="12dp"
+                android:layout_height="0dp"
+                android:layout_weight="45" />
+
+            <View
+                android:layout_width="12dp"
+                android:layout_height="0dp"
+                android:layout_weight="55"
+                android:background="@drawable/bg_bar" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:weightSum="100">
+
+            <View
+                android:layout_width="12dp"
+                android:layout_height="0dp"
+                android:layout_weight="0" />
+
+            <View
+                android:layout_width="12dp"
+                android:layout_height="0dp"
+                android:layout_weight="100"
+                android:background="@drawable/bg_bar_neon" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:weightSum="100">
+
+            <View
+                android:layout_width="12dp"
+                android:layout_height="0dp"
+                android:layout_weight="96" />
+
+            <View
+                android:layout_width="12dp"
+                android:layout_height="0dp"
+                android:layout_weight="4"
+                android:background="@drawable/bg_bar" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:weightSum="100">
+
+            <View
+                android:layout_width="12dp"
+                android:layout_height="0dp"
+                android:layout_weight="96" />
+
+            <View
+                android:layout_width="12dp"
+                android:layout_height="0dp"
+                android:layout_weight="4"
+                android:background="@drawable/bg_bar" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:weightSum="100">
+
+            <View
+                android:layout_width="12dp"
+                android:layout_height="0dp"
+                android:layout_weight="96" />
+
+            <View
+                android:layout_width="12dp"
+                android:layout_height="0dp"
+                android:layout_weight="4"
+                android:background="@drawable/bg_bar" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:weightSum="100">
+
+            <View
+                android:layout_width="12dp"
+                android:layout_height="0dp"
+                android:layout_weight="96" />
+
+            <View
+                android:layout_width="12dp"
+                android:layout_height="0dp"
+                android:layout_weight="4"
+                android:background="@drawable/bg_bar" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Les lettres des jours sous les barres -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="M"
+            android:textColor="@color/text_dark_grey"
+            android:textSize="@dimen/text_small" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="T"
+            android:textColor="@color/text_dark_grey"
+            android:textSize="@dimen/text_small" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="W"
+            android:textColor="@color/text_white"
+            android:textSize="@dimen/text_small" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="T"
+            android:textColor="@color/text_dark_grey"
+            android:textSize="@dimen/text_small" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="F"
+            android:textColor="@color/text_dark_grey"
+            android:textSize="@dimen/text_small" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="S"
+            android:textColor="@color/text_dark_grey"
+            android:textSize="@dimen/text_small" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="S"
+            android:textColor="@color/text_dark_grey"
+            android:textSize="@dimen/text_small" />
+    </LinearLayout>
+</LinearLayout>

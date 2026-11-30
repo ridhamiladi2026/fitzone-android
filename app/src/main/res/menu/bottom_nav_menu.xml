@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Les 5 onglets de la barre de navigation -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_home" android:icon="@drawable/ic_home" android:title="@string/tab_home" />
+    <item android:id="@+id/nav_workouts" android:icon="@drawable/ic_dumbbell" android:title="@string/tab_workouts" />
+    <item android:id="@+id/nav_progress" android:icon="@drawable/ic_bar_chart" android:title="@string/tab_progress" />
+    <item android:id="@+id/nav_schedule" android:icon="@drawable/ic_calendar" android:title="@string/tab_schedule" />
+    <item android:id="@+id/nav_profile" android:icon="@drawable/ic_person_filled" android:title="@string/tab_profile" />
+</menu>

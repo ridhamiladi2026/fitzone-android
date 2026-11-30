@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FitZone</string>
+    <string name="brand_fit">FIT</string>
+    <string name="brand_zone">ZONE</string>
+    <string name="tagline">Train harder. Live stronger.</string>
+
+    <!-- Onboarding -->
+    <string name="skip">Skip</string>
+    <string name="next">Next</string>
+    <string name="get_started">Get started</string>
+    <string name="onboarding_title_1">Train with intent</string>
+    <string name="onboarding_text_1">Structured programs from certified coaches. Every session has a plan.</string>
+    <string name="onboarding_title_2">Every rep counts</string>
+    <string name="onboarding_text_2">Ten minutes at home or an hour at the gym. Pick what fits your day.</string>
+    <string name="onboarding_title_3">See the progress</string>
+    <string name="onboarding_text_3">Weekly stats, streaks and records show how far you have come.</string>
+
+    <!-- Connexion / Inscription -->
+    <string name="login_title">Welcome back</string>
+    <string name="login_subtitle">Log in to continue your training.</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="full_name">Full name</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="hint_email">you@example.com</string>
+    <string name="hint_password">At least 6 characters</string>
+    <string name="hint_name">Your name</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="login">Log in</string>
+    <string name="no_account">New to FitZone?</string>
+    <string name="create_account">Create account</string>
+    <string name="register_subtitle">It takes less than a minute.</string>
+    <string name="have_account">Already have an account?</string>
+    <string name="terms">I agree to the Terms and Privacy Policy</string>
+    <string name="error_email">Enter a valid email</string>
+    <string name="error_password">At least 6 characters</string>
+    <string name="error_name">Enter your name</string>
+    <string name="error_confirm">Passwords don\'t match</string>
+    <string name="error_terms">Please accept the terms</string>
+    <string name="reset_sent">A reset link will be sent to your email</string>
+
+    <!-- Barre de navigation -->
+    <string name="tab_home">Home</string>
+    <string name="tab_workouts">Workouts</string>
+    <string name="tab_progress">Progress</string>
+    <string name="tab_schedule">Schedule</string>
+    <string name="tab_profile">Profile</string>
+
+    <!-- Home -->
+    <string name="home_date">Wednesday, 11 November</string>
+    <string name="home_hello">Hi, Alex</string>
+    <string name="today_label">Today · 45 min</string>
+    <string name="today_title">Upper body power</string>
+    <string name="today_meta">8 exercises · Intermediate</string>
+    <string name="start">Start</string>
+    <string name="calories">kcal burned</string>
+    <string name="trained">trained</string>
+    <string name="streak">day streak</string>
+    <string name="this_week">This week</string>
+    <string name="week_summary">3 of 5 workouts</string>
+    <string name="recommended">Recommended</string>
+    <string name="see_all">See all</string>
+
+    <!-- Entraînements -->
+    <string name="workouts">Workouts</string>
+    <string name="all">All</string>
+    <string name="chest">Chest</string>
+    <string name="back">Back</string>
+    <string name="legs">Legs</string>
+    <string name="shoulders">Shoulders</string>
+    <string name="arms">Arms</string>
+    <string name="abs">Abs</string>
+    <string name="cardio">Cardio</string>
+    <string name="featured_title">Full body mix</string>
+    <string name="featured_meta">9 exercises · 80 min · 720 kcal</string>
+    <string name="start_workout">Start workout</string>
+    <string name="exercises">Exercises</string>
+
+    <!-- Détails de l'exercice -->
+    <string name="sets">Sets</string>
+    <string name="reps">Reps</string>
+    <string name="rest">Rest</string>
+    <string name="target_muscles">Target muscles</string>
+    <string name="how_to">How to do it</string>
+    <string name="start_exercise">Start exercise</string>
+    <string name="exercise_started">Exercise started. Good luck!</string>
+
+    <!-- Progression -->
+    <string name="progress">Progress</string>
+    <string name="week">Week</string>
+    <string name="month">Month</string>
+    <string name="year">Year</string>
+    <string name="active_time">Active time</string>
+    <string name="active_time_value">4h 15m</string>
+    <string name="vs_last_week">+18% vs last week</string>
+    <string name="total_workouts">Workouts</string>
+    <string name="best_streak">Best: 21 days</string>
+    <string name="weight">Weight</string>
+    <string name="weight_value">78.4 kg</string>
+    <string name="weight_change">−2.6 kg since September</string>
+    <string name="statistics">Statistics</string>
+
+    <!-- Planning -->
+    <string name="schedule">Schedule</string>
+    <string name="month_name">November 2026</string>
+    <string name="today">Today</string>
+    <string name="add_workout">Add workout</string>
+    <string name="rest_day">Rest day. Recover well!</string>
+
+    <!-- Profil -->
+    <string name="profile">Profile</string>
+    <string name="user_name">Alex Morgan</string>
+    <string name="user_email">alex@fitzone.app</string>
+    <string name="age">Age</string>
+    <string name="height">Height</string>
+    <string name="fitness_goal">Fitness goal</string>
+    <string name="goal_value">Build muscle</string>
+    <string name="goal_text">5 workouts a week</string>
+    <string name="edit_profile">Edit profile</string>
+    <string name="settings">Settings</string>
+    <string name="notifications">Notifications</string>
+    <string name="units">Units</string>
+    <string name="units_value">Metric</string>
+    <string name="reminder">Workout reminder</string>
+    <string name="reminder_value">07:00</string>
+    <string name="logout">Log out</string>
+    <string name="coming_soon">Coming in the next step</string>
+
+    <string name="cd_back">Back</string>
+    <string name="cd_avatar">Profile photo</string>
+</resources>

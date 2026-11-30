@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Téléphone : la liste des exercices sur 1 colonne -->
+<resources>
+    <integer name="exercise_columns">1</integer>
+</resources>
